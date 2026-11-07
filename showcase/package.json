@@ -1,0 +1,10 @@
+{
+  "name": "taste-profile-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check assets/graph.js && node --check assets/graph-ui.js && node --check assets/search.js && node build.mjs --check"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sample-lantern",
+    "title": "Folded paper lanterns",
+    "summary": "A three-step fold turns tracing paper into a soft shade for an LED lamp.",
+    "topics": [
+      "Paper Craft",
+      "Lighting"
+    ],
+    "date": "2026-01-15T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-lantern"
+  },
+  {
+    "id": "sample-bookbinding",
+    "title": "An exposed stitch notebook",
+    "summary": "Contrasting thread makes the spine of a small handmade notebook part of its design.",
+    "topics": [
+      "Paper Craft",
+      "Bookbinding"
+    ],
+    "date": "2026-01-16T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-bookbinding"
+  },
+  {
+    "id": "sample-reading-lamp",
+    "title": "Light beside a reading chair",
+    "summary": "Bounced light keeps a narrow room readable without putting glare in your line of sight.",
+    "topics": [
+      "Lighting",
+      "Small Space"
+    ],
+    "date": "2026-01-17T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-reading-lamp"
+  },
+  {
+    "id": "sample-clay",
+    "title": "Clay stamps from kitchen tools",
+    "summary": "A fork and an orange peel leave two useful textures on a small test tile.",
+    "topics": [
+      "Ceramic",
+      "Texture"
+    ],
+    "date": "2026-01-18T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-clay"
+  },
+  {
+    "id": "sample-shelving",
+    "title": "A narrow shelf on a single rail",
+    "summary": "A shallow ledge turns an awkward strip of wall into a place for rotating prints.",
+    "topics": [
+      "Small Space",
+      "Paper Craft"
+    ],
+    "date": "2026-01-19T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-shelving"
+  },
+  {
+    "id": "sample-glaze",
+    "title": "Glaze tests in a small kiln",
+    "summary": "A labeled grid makes it easy to compare slip thickness across several firings.",
+    "topics": [
+      "Ceramic",
+      "Texture"
+    ],
+    "date": "2026-01-20T12:00:00+00:00",
+    "url": "https://example.invalid/reels/sample-glaze"
+  }
+]

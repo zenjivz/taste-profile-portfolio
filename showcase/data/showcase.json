@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "dataset": "synthetic",
+  "topics": ["Composition", "Editing", "Field Notes", "Lighting", "Sound", "Color"],
+  "reels": [
+    {"id":"paper-diffuser","title":"Soft light with a paper diffuser","summary":"A tabletop lighting exercise that places a paper diffuser between a lamp and a ceramic mug to soften the shadow on the far side.","topics":["Lighting","Composition"],"takeaway":"The sample pairs a lighting technique with a composition choice. It can be found by searching for the object or browsing either topic."},
+    {"id":"window-portrait","title":"One window, two portraits","summary":"Two portrait setups use the same window, with the subject turning slightly to change the direction of the light.","topics":["Lighting","Composition"]},
+    {"id":"shade-walk","title":"A walk through open shade","summary":"A street scene moves from direct sun into open shade to compare how the same colors look in each spot.","topics":["Lighting","Color","Field Notes"]},
+    {"id":"blue-hour","title":"Warm windows at blue hour","summary":"Warm window light gives a cool evening scene a clear point of attention.","topics":["Lighting","Color"]},
+    {"id":"kitchen-cut","title":"Cutting on the kettle click","summary":"A cut lands on the click of a kettle switch to connect two views of a kitchen.","topics":["Editing","Sound"]},
+    {"id":"room-tone","title":"Saving ten seconds of room tone","summary":"A quiet stretch of room tone smooths the gap between two short voice clips.","topics":["Sound","Editing"]},
+    {"id":"train-platform","title":"Listening on a train platform","summary":"A passing train briefly masks a station announcement, changing which sound draws attention.","topics":["Sound","Field Notes"]},
+    {"id":"market-footsteps","title":"Footsteps before the market opens","summary":"A short scene follows the rhythm of footsteps and shutters along an empty market aisle.","topics":["Sound","Field Notes","Editing"]},
+    {"id":"diagonal-shelf","title":"A diagonal through a crowded shelf","summary":"A slanted row of books guides the eye across a busy background toward a single clear object.","topics":["Composition"]},
+    {"id":"empty-frame","title":"Leaving room for someone to enter","summary":"The camera holds an empty side of the frame before a figure walks into it.","topics":["Composition","Editing"]},
+    {"id":"red-bicycle","title":"Keeping one bright color in frame","summary":"A red bicycle creates a point of emphasis against a muted street corner.","topics":["Composition","Color","Field Notes"]},
+    {"id":"cooler-shadows","title":"Cool shadows and a warm wall","summary":"A single wall shows how a warm surface shifts toward blue where the light falls away.","topics":["Color","Lighting"]},
+    {"id":"corner-loop","title":"A quiet corner, revisited","summary":"Two visits to the same corner show how moving foot traffic changes what fits in a steady frame.","topics":["Field Notes","Composition"]},
+    {"id":"door-match","title":"Matching two doors in motion","summary":"The swing of one door carries into a second shot from another location.","topics":["Editing","Composition"]},
+    {"id":"paper-shadow","title":"A lamp and a folded paper shape","summary":"A small move of the lamp turns the shadow of a folded card from a sharp line into a softer patch.","topics":["Lighting","Composition"]},
+    {"id":"cafe-sound","title":"A cafe scene built from three sounds","summary":"A chair scrape, a cup, and a distant conversation establish a room before it comes into view.","topics":["Sound","Editing"]},
+    {"id":"cloud-white","title":"White balance under passing clouds","summary":"The same wall is filmed during three changes in cloud cover to compare neutral and cool tones.","topics":["Color","Lighting","Field Notes"]},
+    {"id":"late-bus","title":"A bus stop after the last departure","summary":"A wide shot holds the edge of the shelter while street noise carries through the pause.","topics":["Field Notes","Sound","Composition"]}
+  ]
+}
