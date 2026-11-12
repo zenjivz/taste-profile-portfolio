@@ -4,8 +4,8 @@
  * The graph view: the shape of the corpus rather than a list of it.
  *
  * This is the one thing the vault had that this site did not. Reels and clusters are the
- * notes; a `reel_clusters` row is the link. The graph is bipartite by construction - reels
- * never link to each other - so every path between two reels runs through a label they
+ * notes; a `reel_clusters` row is the link. The graph is bipartite by construction — reels
+ * never link to each other — so every path between two reels runs through a label they
  * share. That is precisely the claim a taste profile makes, and it is why a cluster with
  * one member reads as a failure on sight: it connects nothing to nothing.
  *
@@ -16,7 +16,7 @@
  * Canvas rather than SVG: hovering or dragging repaints the entire scene every frame, and
  * a few hundred DOM nodes under a 60fps mutation loop is the point where SVG stops being
  * free. Nothing here is selectable text, so the accessibility cost of canvas is paid by
- * the ledger the server renders underneath - which is also what a reader without
+ * the ledger the server renders underneath — which is also what a reader without
  * JavaScript gets, since a canvas with no script is an empty rectangle.
  */
 
@@ -27,6 +27,7 @@ export type GraphNode = {
   label: string;
   /** Permalink for reels; null for clusters, which exist only in this database. */
   url: string | null;
+  detailUrl?: string;
   /** Clusters: how many reels are filed here. Reels: how many labels it carries. */
   deg: number;
 };
@@ -37,7 +38,8 @@ export type GraphEdge = [reel: number, cluster: number];
  *
  * The four numbers Obsidian puts behind its gear icon, and for the same reason: how a
  * force layout should feel is a matter of taste on a particular screen with a particular
- * corpus. The defaults are adjustable for different screens and graph sizes.
+ * corpus, and no constant compiled in here can be right for every one of them. The
+ * defaults below were tuned by rendering this corpus headlessly and looking at it.
  */
 
 export type Forces = {
@@ -72,19 +74,20 @@ const FORCE_KEY = 'taste-graph-forces';
 /* --------------------------------------------------------------- simulation */
 
 const DAMPING = 0.82;
-/** 262 ticks from 1 to ALPHA_MIN - about four and a half seconds of settle at 60fps. */
+/** 262 ticks from 1 to ALPHA_MIN — about four and a half seconds of settle at 60fps. */
 const ALPHA_DECAY = 0.978;
 const ALPHA_MIN = 0.003;
 /**
  * Gravity is anisotropic, so the layout settles into the stage's shape.
  *
  * Isotropic gravity makes a circle whatever shape the canvas is, so widening the stage
- * alone buys margins rather than graph - which is the whole reason this exists. The
+ * alone buys margins rather than graph — which is the whole reason this exists. The
  * weaker axis is scaled by the aspect ratio raised to GRAVITY_ASPECT_POWER, and the
  * exponent was measured rather than reasoned: 1/r² repulsion against a linear pull
  * suggests g^(-1/3), but the settled layout is a handful of discrete communities and does
- * not obey a clean power law. The exponent balances how the graph settles in wide
- * and narrow stages.
+ * not obey a clean power law. Swept against this corpus over seven stage shapes from
+ * 2.23:1 to 0.61:1, a linear term under-stretches (0.78x of the stage), squared swings to
+ * 1.24x, and 1.5 tracks within about a tenth everywhere.
  *
  * Both axes are scaled, not just x: a phone is a tall box, and only ever weakening the
  * horizontal pull would lay a wide graph into it and leave the slack at top and bottom.
@@ -136,7 +139,7 @@ type Body = {
   r: number;
   /** Repulsion weight. Scales with the node's own size, so a big label carves out
    *  territory. This replaces an earlier mass term that divided repulsion and the link
-   *  force but *not* gravity - which sank every hub to the centre of the picture. */
+   *  force but *not* gravity — which sank every hub to the centre of the picture. */
   charge: number;
 };
 
@@ -319,7 +322,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
   // component too, and localStorage there is a ReferenceError.
   const [forces, setForces] = useState<Forces>(DEFAULT_FORCES);
 
-  // The draw loop reads these every frame but must not be rebuilt when they change -
+  // The draw loop reads these every frame but must not be rebuilt when they change —
   // recreating the simulation on each keystroke would reset the layout mid-search.
   const selectedRef = useRef<number | null>(null);
   const queryRef = useRef('');
@@ -368,8 +371,8 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
     let height = 0;
     let alpha = 1;
 
-    // Two cameras: where we are, and where we are going. Every indirect move - the wheel,
-    // Fit, a resize - sets the target and lets the loop glide there, which is most of what
+    // Two cameras: where we are, and where we are going. Every indirect move — the wheel,
+    // Fit, a resize — sets the target and lets the loop glide there, which is most of what
     // "smooth" means on this page. Direct manipulation (dragging the background, pinching)
     // moves both at once, because a hand on the canvas must not have anything to catch up
     // with.
@@ -388,7 +391,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
     const reduced = prefersReduced();
     // Under a reduced-motion preference the camera and the highlight jump rather than
     // glide. The simulation already runs to a standstill before the first paint there, so
-    // easing these would be the only movement left on the page - and the one the
+    // easing these would be the only movement left on the page — and the one the
     // preference most clearly asks not to see.
     const camEase = reduced ? 1 : CAMERA_EASE;
     const fadeEase = reduced ? 1 : FADE_EASE;
@@ -427,7 +430,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
     }
 
     /** Frame the whole layout. Animated unless asked to snap, which only the very first
-     *  layout does - there is nothing to glide from before the first paint. */
+     *  layout does — there is nothing to glide from before the first paint. */
     function fit(snap = false) {
       if (!bodies.length || !width || !height) return;
       let minX = Infinity;
@@ -504,7 +507,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
 
     function draw() {
       // Read per paint rather than cached at setup. A cached palette went stale the first
-      // time the colour scheme changed under it - the page turned light and the canvas
+      // time the colour scheme changed under it — the page turned light and the canvas
       // stayed a dark rectangle, because the only thing that would have refreshed it was a
       // media-query listener that does not fire in every environment that can change the
       // scheme. Custom properties are a style read, not a layout read, so this is cheap and
@@ -552,7 +555,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
           ctx.arc(x, y, r, 0, Math.PI * 2);
           ctx.fill();
         } else if (r >= 3.6) {
-          // Hollow: a reel is a leaf. Orphans - no label at all - are the only place hue
+          // Hollow: a reel is a leaf. Orphans — no label at all — are the only place hue
           // appears, because they are a status: the review queue, drawn as a halo.
           ctx.fillStyle = palette.paper;
           ctx.strokeStyle = node.deg === 0 ? palette.wait : palette.muted;
@@ -638,7 +641,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
     }
 
     /**
-     * Repaint without scheduling - used only where a frame of latency would be felt,
+     * Repaint without scheduling — used only where a frame of latency would be felt,
      * which is panning and pinching. Laying out a few hundred nodes costs well under a
      * frame, and a rAF here would mean the gesture inherits the failure below: no frames,
      * no paint.
@@ -655,7 +658,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
       const first = width === 0;
       // A fullscreen toggle or a window resize changes the aspect, and the layout's
       // gravity is aspect-aware, so the settled shape is now wrong for the box. Re-settle
-      // gently and re-frame - but only for a real change, or every scrollbar appearing
+      // gently and re-frame — but only for a real change, or every scrollbar appearing
       // would throw away wherever the reader had zoomed to.
       const changed =
         !first &&
@@ -694,8 +697,8 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
     /*
      * Failsafe, for the same reason motion.tsx has one, and with more at stake.
      *
-     * A page the browser is not compositing - a background tab, a prerender, a devtools
-     * pane that is not on screen - gets no animation frames at all. Verified here: the
+     * A page the browser is not compositing — a background tab, a prerender, a devtools
+     * pane that is not on screen — gets no animation frames at all. Verified here: the
      * canvas sat at zero painted pixels indefinitely while the simulation waited for a
      * frame that was never going to arrive. Under a reveal that costs you an animation;
      * under a canvas it costs you the entire view, because there is no un-styled fallback
@@ -740,7 +743,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
       try {
         canvas.setPointerCapture(e.pointerId);
       } catch {
-        /* not capturable - pan and drag still work, they just end at the canvas edge */
+        /* not capturable — pan and drag still work, they just end at the canvas edge */
       }
       const p = local(e);
       pointers.set(e.pointerId, p);
@@ -818,7 +821,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
       if (isClick) {
         const hit = pick(p.x, p.y);
         // Clicking the selected node clears it, so there is always a way back out without
-        // hunting for empty canvas - which on a dense graph there may not be.
+        // hunting for empty canvas — which on a dense graph there may not be.
         setSelected((cur) => (hit === null || hit === cur ? null : hit));
       }
       dragNode = null;
@@ -933,7 +936,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
   }, []);
 
   // The overlay is `position: fixed`, which resolves against a transformed ancestor if
-  // there is one - and there is. See the rule this class drives in globals.css.
+  // there is one — and there is. See the rule this class drives in globals.css.
   useEffect(() => {
     const cls = 'graph-immersive';
     document.body.classList.toggle(cls, expanded);
@@ -968,7 +971,7 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
       try {
         window.localStorage.setItem(FORCE_KEY, JSON.stringify(next));
       } catch {
-        /* storage blocked - the change still applies for this visit */
+        /* storage blocked — the change still applies for this visit */
       }
       return next;
     });
@@ -1070,12 +1073,15 @@ export function GraphCanvas({ nodes, edges }: { nodes: GraphNode[]; edges: Graph
             )}
             {node.kind === 'reel' && node.deg === 0 && (
               <div className="meta graph-card-links">
-                No topics assigned.
+                The pipeline saved no labels for this reel.
               </div>
             )}
-            {node.url && (
-              <a className="graph-card-open" href={node.url}>
-                Open record
+            {node.detailUrl && (
+              <a className="graph-card-open" href={node.detailUrl}>Open reel</a>
+            )}
+            {node.url && !node.detailUrl && (
+              <a className="graph-card-open" href={node.url} target="_blank" rel="noreferrer">
+                Open permalink
               </a>
             )}
             <button

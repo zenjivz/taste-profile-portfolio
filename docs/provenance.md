@@ -1,13 +1,13 @@
 # Provenance
 
-The release is a clean source snapshot of parts of Zenji Van Zutphen's original Taste Profile project, with a local input adapter and a separate static portfolio demo. It carries no private Git history.
+This release publishes the read-only demo source and the curated sample used at the live portfolio URL. The local Python workflow and fictional examples are also available in this repository.
 
-| Source | What was retained or adapted |
+| Source | What is included |
 | --- | --- |
-| `ingest/` and `vault_writer/` | Processing and note-writing stages from the original project. This release uses local input and local storage. Optional model adapters start disabled. |
-| `web/app/graph/canvas.tsx`, `web/app/motion.tsx`, and `web/app/globals.css` | The original graph renderer, motion utilities, and styles, paired with a small static Next.js shell. |
-| `showcase/` | A static demo whose Canvas layout, drawing, and gestures adapt the original graph. The palette, controls, and detail layout also draw from the original interface. |
-| `fixtures/` and `showcase/data/` | Fictional records written for this release. The local workflow and Next.js graph reference share one fixture; the portfolio demo uses its own larger sample. The sample reference URLs use `example.invalid`. |
-| `tests/` | Selected tests with synthetic or scrubbed inputs, plus coverage for the local workflow. |
+| `web/` | The Next.js portfolio app, including the topic graph and Reel detail views. |
+| `web/data/demo.json` and `web/public/demo-frames/` | Nine selected public Instagram Reels from the author’s saved collection, with original post links, archived processing results, and 49 keyframes. |
+| `ingest/` and `vault_writer/` | Processing and note-writing stages adapted from the connected project. This checkout uses local input and storage, with optional model adapters disabled by default. |
+| `fixtures/` and `showcase/` | Fictional inputs for the local workflow and offline static showcase. |
+| `tests/` | Selected tests with synthetic or scrubbed inputs and local workflow coverage. |
 
-The private collection, correction history, evaluation material, credentials, deployment details, and connected application code are outside this release. The demo includes no third-party Instagram content. Dependencies declared in the package files keep their respective licenses.
+The private collection beyond the selected sample, private notes, correction history, vectors, database identifiers, storage URLs, credentials, and connected application code are outside this release. The creator material in the sample and the bundled fonts have their own rights and license terms. See the [repository README](../README.md#license).

@@ -1,40 +1,46 @@
-import Link from 'next/link';
-import samples from '../../fixtures/reels.sample.json';
-import { GraphCanvas, type GraphEdge, type GraphNode } from './graph/canvas';
+import { authorName, reels, title } from './db';
+import { CountUp, Reveal, Words } from './motion';
 
-const counts = new Map<string, number>();
-for (const entry of samples) {
-  for (const topic of entry.topics) counts.set(topic, (counts.get(topic) ?? 0) + 1);
-}
-const clusterPositions = new Map<string, number>();
-const nodes: GraphNode[] = samples.map((entry) => ({
-  kind: 'reel', label: entry.title, url: '#'+entry.id, deg: entry.topics.length,
-}));
-for (const [topic, deg] of counts) {
-  clusterPositions.set(topic, nodes.length);
-  nodes.push({ kind: 'cluster', label: topic, url: null, deg });
-}
-const edges: GraphEdge[] = samples.flatMap((entry, index) =>
-  entry.topics.map((topic): GraphEdge => [index, clusterPositions.get(topic)!]),
-);
-
-export default function SampleGraph() {
+// Use the original Status layout, with a ledger of real archived outputs in place
+// of the live ingest queue. No job status, timestamp, or cost is inferred.
+export default function Home() {
+  const snapshot = reels();
+  const classified = snapshot.filter((r) => r.provenance.summary === 'derived.classifier').length;
+  const keyframes = snapshot.reduce((count, r) => count + r.keyframe_count, 0);
   return (
     <main>
       <div className="masthead-block">
-        <div className="meta">Source preview / fictional data</div>
-        <h1 className="display">Taste Profile</h1>
-        <p className="lede">Open the graph or read the sample records below.</p>
+        <h1 className="display"><Words text="Pipeline status" /></h1>
+        <Reveal as="p" className="lede" delay={3}>
+          Explore nine saved reels and what Taste Profile extracted from them. This demo uses a fixed snapshot, so new shares and edits are unavailable.
+        </Reveal>
       </div>
-      <GraphCanvas nodes={nodes} edges={edges} />
-      <section className="ledger" aria-labelledby="sample-records">
-        <div className="ledger-head"><h2 id="sample-records" className="meta">Sample records</h2></div>
-        {samples.map((entry) => (
-          <article key={entry.id} id={entry.id} className="notice">
-            <h3 className="display"><Link href={'#'+entry.id}>{entry.title}</Link></h3>
-            <p>{entry.summary}</p>
-            <p className="meta">{entry.topics.join(' / ')}</p>
-          </article>
+
+      <div className="band band-3">
+        <Reveal as="div" className="band-cell" delay={0}>
+          <CountUp value={snapshot.length} />
+          <div className="meta">Reels ingested</div>
+        </Reveal>
+        <Reveal as="div" className="band-cell" delay={1}>
+          <CountUp value={classified} />
+          <div className="meta">Model summaries</div>
+        </Reveal>
+        <Reveal as="div" className="band-cell" delay={2}>
+          <CountUp value={keyframes} />
+          <div className="meta">Stored keyframes</div>
+        </Reveal>
+      </div>
+
+      <section className="ledger">
+        <div className="ledger-head"><div className="meta">Stored pipeline outputs</div></div>
+        {snapshot.map((r, i) => (
+          <Reveal as="article" key={r.id} className="row" delay={i % 6}>
+            <div className="status" style={{ color: 'var(--ok)' }}>Saved</div>
+            <div>
+              <a className="row-link" href={`/reel/${r.shortcode}`}>{title(r)}</a>
+              <div className="row-meta meta">{r.author ? `${authorName(r.author)} · ` : ''}{r.keyframe_count} stored keyframe{r.keyframe_count === 1 ? '' : 's'}</div>
+            </div>
+          </Reveal>
         ))}
       </section>
     </main>

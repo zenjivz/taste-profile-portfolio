@@ -8,7 +8,7 @@
  * nothing hijacks scrolling, and every entrance is under 700ms.
  *
  * Reveals are opt-in via a `js` class set in the document head. Without JavaScript the
- * hidden state never applies and the page renders plainly - a status page that shows
+ * hidden state never applies and the page renders plainly — a status page that shows
  * nothing because an observer failed to fire would be worse than one that never animated.
  */
 
@@ -23,7 +23,7 @@ function prefersReduced() {
 /**
  * Fires once, when the element first crosses into view.
  *
- * The failsafe timer is not paranoia. A hidden document reports no intersections at all -
+ * The failsafe timer is not paranoia. A hidden document reports no intersections at all —
  * verified: an observer on an element sitting at y=175 in a 720px viewport fired zero
  * callbacks in 1.2s while document.visibilityState was "hidden". So a page loaded into a
  * background tab, a restored session, or a prerender can reach the user having never run
@@ -169,7 +169,7 @@ export function CountUp({ value, duration = 750 }: { value: number; duration?: n
     const t0 = performance.now();
     const tick = (now: number) => {
       const p = Math.min(1, (now - t0) / duration);
-      // easeOutExpo - fast commit, soft landing, matches the CSS easing elsewhere.
+      // easeOutExpo — fast commit, soft landing, matches the CSS easing elsewhere.
       const eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p);
       setN(Math.round(eased * value));
       if (p < 1) raf = requestAnimationFrame(tick);

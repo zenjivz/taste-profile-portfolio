@@ -2,11 +2,11 @@
  * Design system: paper, ink, and rules.
  *
  * Three ideas do all the work, and every rule below serves one of them:
- *   1. Typography carries the hierarchy - a display serif against tiny tracked sans,
+ *   1. Typography carries the hierarchy — a display serif against tiny tracked sans,
  *      with almost nothing in between. No decorative colour, no shadows, no fills.
- *   2. 1px rules are the structure - the page reads as a ruled grid, so borders are
+ *   2. 1px rules are the structure — the page reads as a ruled grid, so borders are
  *      load-bearing rather than ornamental.
- *   3. Motion is a reveal, never a performance - content rises once and settles.
+ *   3. Motion is a reveal, never a performance — content rises once and settles.
  *
  * Colour is deliberately scarce. Status is the only place hue appears at all, and even
  * there it is desaturated into the paper palette so a failed job reads as a serious
@@ -346,7 +346,7 @@ a.band-cell.is-active {
    with it. Outline until hovered, where the solid state is the same ink as the type.
  *
  * DOUBLED SELECTOR, DELIBERATELY. `.button` is declared ~280 lines below this, and at
- * equal specificity the later rule wins - so every declaration here was overridden and
+ * equal specificity the later rule wins — so every declaration here was overridden and
  * the quiet variant had never once rendered. Refresh drew as a solid ink block under the
  * heading, which is the exact thing this variant exists to prevent.
  *
@@ -388,7 +388,7 @@ a.band-cell.is-active {
    Search and Reel have several and need real names on them. Sized here rather than at
    each call site, which is how four pages ended up carrying the same magic 1.6rem
    inline. The margin reset matters: h2.display carries 3rem of it, and inside a
-   baseline-aligned flex head that pushes the whole line - meta text included - down. */
+   baseline-aligned flex head that pushes the whole line — meta text included — down. */
 .ledger-head .display {
   font-size: clamp(1.3rem, 2.6vw, 1.6rem);
   margin-top: 0;
@@ -456,7 +456,7 @@ a.band-cell.is-active {
   margin-top: 0.5rem;
 }
 
-/* Chips are type, not buttons - a row of filled controls would out-shout the reel
+/* Chips are type, not buttons — a row of filled controls would out-shout the reel
    itself, which is the thing being judged. */
 .chip {
   font-family: var(--font-sans), sans-serif;
@@ -676,7 +676,7 @@ a.band-cell.is-active {
 /* The graph breaks out of the 1080px shell; the prose above it does not.
  *
  * A force layout given a 1080px column on a 1900px display spends the difference on
- * nothing - the blob is centred and both margins sit empty - while the same node count
+ * nothing — the blob is centred and both margins sit empty — while the same node count
  * crammed into the narrower box reads as a hairball. Width is the cheapest legibility
  * this page can buy.
  *
@@ -686,7 +686,7 @@ a.band-cell.is-active {
  *
  * The extra 1rem is scrollbar allowance. 100vw counts the scrollbar and the document
  * width does not, so a bleed computed from vw alone overflows by exactly the scrollbar
- * on every platform that reserves space for one - trading empty margins for a horizontal
+ * on every platform that reserves space for one — trading empty margins for a horizontal
  * scrollbar, which is the worse of the two. Half of it comes off each side so the block
  * stays centred. */
 .graph {
@@ -770,12 +770,12 @@ a.band-cell.is-active {
 
 /* Full screen.
    The class is applied whether or not the Fullscreen API accepted the request, because it
-   is refused outright on iOS Safari and inside some embeds - there, a fixed overlay is the
+   is refused outright on iOS Safari and inside some embeds — there, a fixed overlay is the
    whole feature rather than a fallback, and Escape still closes it. Both paths therefore
    have to produce the same box, so none of this is written against :fullscreen. */
 /* A fixed overlay resolves against its nearest transformed ancestor rather than the
    viewport, and `.route` holds its entrance animation's final transform forever through
-   `animation-fill-mode: both`. That trapped the overlay inside the shell's measure - a
+   `animation-fill-mode: both`. That trapped the overlay inside the shell's measure — a
    912px box 88px tall instead of the screen. Native fullscreen hid the bug, because there
    the browser sizes the element itself and never consults this rule.
 
@@ -998,7 +998,7 @@ body.graph-immersive .route {
 
 /* --- scroll-triggered reveal ---------------------------------------------
    The hidden state is scoped to html.js, set by an inline script in <head>. Without
-   JavaScript the rule never matches and everything renders plainly - a status page that
+   JavaScript the rule never matches and everything renders plainly — a status page that
    shows nothing because an IntersectionObserver failed would be a worse bug than any it
    was built to report. */
 
@@ -1097,8 +1097,8 @@ body.graph-immersive .route {
    Reference-site polish lives here rather than in entrances: motion you summon is
    motion you never get tired of. */
 
-/* Every list row on the site is one of four shapes - a queue job, a reel, a counted
-   label, a review card - and they hover identically on purpose. The selectors are
+/* Every list row on the site is one of four shapes — a queue job, a reel, a counted
+   label, a review card — and they hover identically on purpose. The selectors are
    grouped rather than restated per page so a change to the gesture cannot land on one
    surface and miss the rest, which is how Search and Digest shipped with rows that did
    not respond to the pointer at all. */
@@ -1125,7 +1125,7 @@ body.graph-immersive .route {
    `.js .reveal` declares the entrance transition and outranks a bare `.row`, so the
    background-color transition those rows ask for has never actually applied and the
    Status ledger has been snapping rather than fading since it was built. The stagger
-   delay stays on the entrance properties alone - carried into background-color it would
+   delay stays on the entrance properties alone — carried into background-color it would
    make a row eight places down wait half a second to acknowledge the pointer. */
 .js .reveal.row,
 .js .reveal.hit,
@@ -1188,7 +1188,7 @@ body.graph-immersive .route {
 }
 
 /* A counted bar is the row's figure, so it answers the pointer the way .band-figure
-   does - a shade more present, not a colour change. */
+   does — a shade more present, not a colour change. */
 .graph-row:hover .graph-bar {
   opacity: 0.8;
 }
@@ -1341,7 +1341,7 @@ body.graph-immersive .route {
 /* --- digest stills ---------------------------------------------------------
    Buried and This week list reels you have by definition forgotten, so the row's job is
    recognition and a still does that in a way a written headline cannot. Narrow on
-   purpose: this is a cue beside the row, not its subject - that is /review, where the
+   purpose: this is a cue beside the row, not its subject — that is /review, where the
    thumbnail is most of the available evidence and gets 132px. */
 
 .hit.has-thumb {
@@ -1363,7 +1363,7 @@ body.graph-immersive .route {
   transition: filter 0.3s var(--ease);
 }
 
-/* Answers the pointer the way the title and the bars do - a shade more present, not a
+/* Answers the pointer the way the title and the bars do — a shade more present, not a
    different treatment. */
 .hit:hover .hit-thumb {
   filter: saturate(1);
@@ -1530,7 +1530,7 @@ body.graph-immersive .route {
     opacity: 1;
     transform: none;
   }
-  /* Transform only - the bar's 0.55 opacity is its weight in the design, not an
+  /* Transform only — the bar's 0.55 opacity is its weight in the design, not an
      animation state, and resetting it here would print every bar at full ink. */
   .js .reveal .graph-bar {
     transform: none;

@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "reels": [
+    {
+      "reel": {
+        "id": "DdE0oJTJWb1",
+        "shortcode": "DdE0oJTJWb1",
+        "url": "https://www.instagram.com/p/DdE0oJTJWb1/",
+        "headline": "Shell(f) wall shelf for Hario V60",
+        "summary": "A 3D-printed wall shelf prototype designed to hold a Hario V60 dripper and its filter papers, shaped like a clam shell.",
+        "caption": "Introducing Shell(f), a wall shelf built around my Hario coffee setup, holding both V60 filter papers and the dripper itself.\n\nI’ve always thought the folded filters kinda looked like large clam shells, so I followed that thought through to designing and printing this prototype.\n\nBeen having a lot of fun making small improvements to the daily rituals that keep me balanced, making coffee is one of them. Testing different ideas in my morning routine and I’m pretty happy with how this one works.\n\nWill share more prototypes and thinking in another post.",
+        "transcript": ". . . .",
+        "on_screen_text": "HARIO 03\nHARIO 03 APPROX 500 400 02 HARIO\n02 HARIO 400 TANITA KD-321 ON OFF WEIGHT TARE mL·floz Max. 105oz d=0.05oz ( Micro Mode : 0~10.58oz d=0.01oz / ~52.9oz d=0.02oz) Max. 3kg d=1g ( Micro Mode : 0~300g d=0.1g / ~1500g d=0.5g )\nAPPROX 500 400 MADE IN JAPAN 02 HARIO",
+        "author": "John Chen",
+        "media_kind": "video",
+        "products": [
+          "Hario V60",
+          "Tanita KD-321"
+        ],
+        "places": [],
+        "duration_s": null,
+        "posted_date": "2026-09-09",
+        "keyframe_count": 8,
+        "shared_at": "2026-11-01 21:54:09.099903+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "transcript": "derived.audio_transcript",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "shown",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.056224",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.007354
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.04887
+          }
+        }
+      },
+      "labels": [
+        "Coffee",
+        "Design"
+      ],
+      "entities": [
+        {
+          "kind": "product",
+          "label": "Hario V60"
+        },
+        {
+          "kind": "product",
+          "label": "Tanita KD-321"
+        }
+      ],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 1.533333,
+          "src": "demo-frames/DdE0oJTJWb1/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 5.633333,
+          "src": "demo-frames/DdE0oJTJWb1/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 7.133333,
+          "src": "demo-frames/DdE0oJTJWb1/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 10.2,
+          "src": "demo-frames/DdE0oJTJWb1/3.jpg"
+        },
+        {
+          "idx": 4,
+          "timestamp_s": 11.5,
+          "src": "demo-frames/DdE0oJTJWb1/4.jpg"
+        },
+        {
+          "idx": 5,
+          "timestamp_s": 12.9,
+          "src": "demo-frames/DdE0oJTJWb1/5.jpg"
+        },
+        {
+          "idx": 6,
+          "timestamp_s": 15.366667,
+          "src": "demo-frames/DdE0oJTJWb1/6.jpg"
+        },
+        {
+          "idx": 7,
+          "timestamp_s": 18.933333,
+          "src": "demo-frames/DdE0oJTJWb1/7.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "Detk8pZASU9",
+        "shortcode": "Detk8pZASU9",
+        "url": "https://www.instagram.com/p/Detk8pZASU9/",
+        "headline": "Metal finishes in industrial design",
+        "summary": "A breakdown of different metal finishing options, including brushed finish, used for industrial design work.",
+        "caption": "Understanding metal finishes in industrial design \n\nThis is a handful of options for finishing metal I’ve been exploring. There are lots more to cover\n\n#industrialdesign #metalfinishes #tumbledstones #design #designfinishes",
+        "transcript": null,
+        "on_screen_text": "Brushed Clean / linear but signs of use + scratches become obvious overtime ODDEVEN",
+        "author": "noahcorban",
+        "media_kind": "video",
+        "products": [],
+        "places": [],
+        "duration_s": null,
+        "posted_date": "2026-10-20",
+        "keyframe_count": 1,
+        "shared_at": "2026-11-02 12:31:49.333587+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "not-stored",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.012116",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006342
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.005774
+          }
+        }
+      },
+      "labels": [
+        "Design"
+      ],
+      "entities": [],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 0,
+          "src": "demo-frames/Detk8pZASU9/0.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "De4_vgBSNiT",
+        "shortcode": "De4_vgBSNiT",
+        "url": "https://www.instagram.com/p/De4_vgBSNiT/",
+        "headline": "Collateral (2004) Vincent monologue scene",
+        "summary": "Clip from Michael Mann's Collateral featuring Tom Cruise's Vincent delivering a philosophical, confrontational monologue to Jamie Foxx's Max in a cab.",
+        "caption": "Collateral (2004) is Michael Mann’s sleek, intense neo-noir thriller that turns a single night in Los Angeles into a gripping cat-and-mouse story. At its center is Vincent, the cold, professional hitman played with chilling precision by Tom Cruise(@tomcruise).\nCruise delivers one of his most controlled and unsettling performances as Vincent. With his silver-gray hair, sharp suits, and calm demeanor, he creates a killer who is efficient, philosophical, and quietly terrifying. Cruise strips away his usual charm and replaces it with icy focus, making every conversation and calculated move feel dangerous. His performance dominates the film - the way he talks, the stillness, and the sudden bursts of violence all make Vincent an unforgettable antagonist.\nOpposite him is Jamie Foxx(@iamjamiefoxx ) as Max, the ordinary cab driver pulled into Vincent’s deadly night. Their tense, evolving dynamic drives the story.\nJada Pinkett Smith appears as Annie, Max’s potential love interest and a key target. Mark\nRuffalo (@markruffalo) plays Detective Fanning, the determined cop trying to piece things together, while Javier Bardem has a memorable supporting turn as a crime boss.\nWith Mann’s stylish night-time cinematography and tight direction, Collateral remains a masterclass in tension and character.\nA cold, brilliant night of danger. Pure intensity.\n#viral #reels #tomcruise #viralreels #viralcontent",
+        "transcript": "First time in LA? No. I tell you truth whenever I'm here, I can't wait to leave. I just sprawled out disconnected. You know, that's me. You like it? It's my home. 17 million people. This is country where the fifth biggest economy in the world. Nobody knows each other. I read about this guy. He gets on the MTA here. He dies. Huh? Six hours, he's riding a subway before anybody notices. It's a corpse doing laps around LA. People on and off sit next to him. And what do you know this is? And why did you kill me? Look at me, it's not like I get back. I've been frightened. It's Dr. Ruth. That's the question. Paper towels, clean cab. The little company someday. And what you got to say? I didn't know this was. Someday, someday my dream will come. When night you'll wake up and you'll discover it ever after. It's all turned around on you. It never will. Suddenly you are old. It didn't happen. It never will. Because you were never going to do it anyway. You're pushing in a memory that zone out in your buggo lounger. Being hypnotized by daytime TV for the rest of your life. And what you talked to me about murder. Now, whatever it took, was a down payment. And I'll make a town car. That girl, you can't even call that girl. What the fuck are you still doing driving a cab?",
+        "on_screen_text": "First time in L.A?\nThis the country with the 5th biggest economy in the world\nBefore anyone notices his corpse doing laps around L.A\nNobody notices\n- How much you got saved? - That ain't none of your business.\nIt's all turned around on you. It never will. Suddenly you are old.\nAnd it never will, because you were never gonna do it anyway.\nDon't you talk to me about murder.",
+        "author": "Vincent",
+        "media_kind": "video",
+        "products": [],
+        "places": [],
+        "duration_s": null,
+        "posted_date": "2026-10-24",
+        "keyframe_count": 12,
+        "shared_at": "2026-11-02 12:00:42.218302+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "transcript": "derived.audio_transcript",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "shown",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.078972",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.008698
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.070274
+          }
+        }
+      },
+      "labels": [
+        "Philosophy"
+      ],
+      "entities": [],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 0,
+          "src": "demo-frames/De4_vgBSNiT/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 3,
+          "src": "demo-frames/De4_vgBSNiT/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 6,
+          "src": "demo-frames/De4_vgBSNiT/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 9,
+          "src": "demo-frames/De4_vgBSNiT/3.jpg"
+        },
+        {
+          "idx": 4,
+          "timestamp_s": 12,
+          "src": "demo-frames/De4_vgBSNiT/4.jpg"
+        },
+        {
+          "idx": 5,
+          "timestamp_s": 15,
+          "src": "demo-frames/De4_vgBSNiT/5.jpg"
+        },
+        {
+          "idx": 6,
+          "timestamp_s": 18,
+          "src": "demo-frames/De4_vgBSNiT/6.jpg"
+        },
+        {
+          "idx": 7,
+          "timestamp_s": 21,
+          "src": "demo-frames/De4_vgBSNiT/7.jpg"
+        },
+        {
+          "idx": 8,
+          "timestamp_s": 24,
+          "src": "demo-frames/De4_vgBSNiT/8.jpg"
+        },
+        {
+          "idx": 9,
+          "timestamp_s": 27,
+          "src": "demo-frames/De4_vgBSNiT/9.jpg"
+        },
+        {
+          "idx": 10,
+          "timestamp_s": 30,
+          "src": "demo-frames/De4_vgBSNiT/10.jpg"
+        },
+        {
+          "idx": 11,
+          "timestamp_s": 33,
+          "src": "demo-frames/De4_vgBSNiT/11.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "DY5pm5tzRo5",
+        "shortcode": "DY5pm5tzRo5",
+        "url": "https://www.instagram.com/p/DY5pm5tzRo5/",
+        "headline": "Bridge to heaven viewpoint",
+        "summary": "A scenic bridge-like location is revealed, with the creator wearing Bruno Magli lace-up shoes.",
+        "caption": "Bridge to heaven? \n\nLace-ups by @brunomagliofficial \n\n#mindblown",
+        "transcript": null,
+        "on_screen_text": "don't worry. I know a spot.",
+        "author": "Ian Kim",
+        "media_kind": "video",
+        "products": [
+          "Bruno Magli lace-ups"
+        ],
+        "places": [],
+        "duration_s": 6.17500019073486,
+        "posted_date": "2026-05-29",
+        "keyframe_count": 2,
+        "shared_at": "2026-08-19 21:36:55.519442+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "not-stored",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.006486",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006486
+          }
+        }
+      },
+      "labels": [
+        "Fashion",
+        "Travel"
+      ],
+      "entities": [
+        {
+          "kind": "product",
+          "label": "Bruno Magli lace-ups"
+        }
+      ],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 0,
+          "src": "demo-frames/DY5pm5tzRo5/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 3,
+          "src": "demo-frames/DY5pm5tzRo5/1.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "DdVVSnkM5wa",
+        "shortcode": "DdVVSnkM5wa",
+        "url": "https://www.instagram.com/p/DdVVSnkM5wa/",
+        "headline": "Paris reel that grew followers",
+        "summary": "Creator breaks down a Paris travel reel that gained them almost 3K followers, discussing CTA and views.",
+        "caption": "I personally think it should’ve been way more considering 4milions of views 🥲\nBut I didn’t have a good CTA in the caption\n\nFeel free to follow me now :)\nAnd use this idea for your next trip !\n\n#instagram #paris #parisfrance #parisjetaime",
+        "transcript": null,
+        "on_screen_text": "The reel that got me almost 3K followers So, how was Paris?\nThe reel that got me almost 3K followers So, how was Paris? Well...\nThe reel that got me almost 3K followers GENERALI CLIMATE LAB\nThe reel that got me almost 3K followers",
+        "author": "Negin - نگین",
+        "media_kind": "video",
+        "products": [],
+        "places": [
+          "Paris, France"
+        ],
+        "duration_s": null,
+        "posted_date": "2026-09-16",
+        "keyframe_count": 5,
+        "shared_at": "2026-11-02 12:18:14.619421+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "not-stored",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.037812",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006664
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.031148
+          }
+        }
+      },
+      "labels": [
+        "Editing",
+        "Travel"
+      ],
+      "entities": [
+        {
+          "kind": "place",
+          "label": "Paris, France"
+        }
+      ],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 0,
+          "src": "demo-frames/DdVVSnkM5wa/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 3,
+          "src": "demo-frames/DdVVSnkM5wa/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 6,
+          "src": "demo-frames/DdVVSnkM5wa/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 9,
+          "src": "demo-frames/DdVVSnkM5wa/3.jpg"
+        },
+        {
+          "idx": 4,
+          "timestamp_s": 12,
+          "src": "demo-frames/DdVVSnkM5wa/4.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "DcZgAtspc3m",
+        "shortcode": "DcZgAtspc3m",
+        "url": "https://www.instagram.com/p/DcZgAtspc3m/",
+        "headline": "Iceland couple travel transition",
+        "summary": "A couple-themed Iceland travel clip using a transition effect, framed as a bucket-list trip idea.",
+        "caption": "you + me Iceland? #iceland #bucketlist #travel #couple #transition",
+        "transcript": null,
+        "on_screen_text": null,
+        "author": "clauds ♡",
+        "media_kind": "video",
+        "products": [],
+        "places": [
+          "Iceland"
+        ],
+        "duration_s": null,
+        "posted_date": "2026-08-23",
+        "keyframe_count": 7,
+        "shared_at": "2026-11-02 11:46:44.099843+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "not-stored",
+          "on_screen_text": "not-stored"
+        },
+        "cost_usd": "0.021608",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006338
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.01527
+          }
+        }
+      },
+      "labels": [
+        "Editing",
+        "Relationship",
+        "Travel"
+      ],
+      "entities": [
+        {
+          "kind": "place",
+          "label": "Iceland"
+        }
+      ],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 4.641857,
+          "src": "demo-frames/DcZgAtspc3m/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 5.362145,
+          "src": "demo-frames/DcZgAtspc3m/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 6.082433,
+          "src": "demo-frames/DcZgAtspc3m/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 6.802721,
+          "src": "demo-frames/DcZgAtspc3m/3.jpg"
+        },
+        {
+          "idx": 4,
+          "timestamp_s": 7.683073,
+          "src": "demo-frames/DcZgAtspc3m/4.jpg"
+        },
+        {
+          "idx": 5,
+          "timestamp_s": 8.443377,
+          "src": "demo-frames/DcZgAtspc3m/5.jpg"
+        },
+        {
+          "idx": 6,
+          "timestamp_s": 9.083633,
+          "src": "demo-frames/DcZgAtspc3m/6.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "DecDEEUzL6e",
+        "shortcode": "DecDEEUzL6e",
+        "url": "https://www.instagram.com/p/DecDEEUzL6e/",
+        "headline": "Photoshop Lightroom photo edit process",
+        "summary": "A creator edits a photo using Lightroom and Photoshop, showing before/after retouching without AI tools.",
+        "caption": "did i ruin it? #photoshop\n.\ncreated in lightroom & photoshop, no genAI was used.\neven cooked photos can be fire with the right tools ✌️",
+        "transcript": "안녕 네 같이 네",
+        "on_screen_text": "time to look for inspiration Art & Design DYNAMIC POSES ART Line gojo icon...\nWiison P\nHADES",
+        "author": "ian ✦",
+        "media_kind": "video",
+        "products": [],
+        "places": [],
+        "duration_s": null,
+        "posted_date": "2026-10-13",
+        "keyframe_count": 6,
+        "shared_at": "2026-11-02 11:57:38.849188+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "transcript": "derived.audio_transcript",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "shown",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.067654",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006524
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.06113
+          }
+        }
+      },
+      "labels": [
+        "Art",
+        "Design",
+        "Editing"
+      ],
+      "entities": [],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 3.666667,
+          "src": "demo-frames/DecDEEUzL6e/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 5.958333,
+          "src": "demo-frames/DecDEEUzL6e/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 7.625,
+          "src": "demo-frames/DecDEEUzL6e/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 9.375,
+          "src": "demo-frames/DecDEEUzL6e/3.jpg"
+        },
+        {
+          "idx": 4,
+          "timestamp_s": 11.083333,
+          "src": "demo-frames/DecDEEUzL6e/4.jpg"
+        },
+        {
+          "idx": 5,
+          "timestamp_s": 12.833333,
+          "src": "demo-frames/DecDEEUzL6e/5.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "Ddj0i8opT1R",
+        "shortcode": "Ddj0i8opT1R",
+        "url": "https://www.instagram.com/p/Ddj0i8opT1R/",
+        "headline": "Patagonia sunrise",
+        "summary": "A video showing sunrise over the Patagonia landscape.",
+        "caption": "sunrise in the patagonias.",
+        "transcript": null,
+        "on_screen_text": null,
+        "author": "jon purcell",
+        "media_kind": "video",
+        "products": [],
+        "places": [
+          "Patagonia"
+        ],
+        "duration_s": null,
+        "posted_date": "2026-09-21",
+        "keyframe_count": 4,
+        "shared_at": "2026-11-02 12:24:27.298521+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "not-stored",
+          "on_screen_text": "not-stored"
+        },
+        "cost_usd": "0.030406",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.006056
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.02435
+          }
+        }
+      },
+      "labels": [
+        "Travel"
+      ],
+      "entities": [
+        {
+          "kind": "place",
+          "label": "Patagonia"
+        }
+      ],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 0,
+          "src": "demo-frames/Ddj0i8opT1R/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 3,
+          "src": "demo-frames/Ddj0i8opT1R/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 6,
+          "src": "demo-frames/Ddj0i8opT1R/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 9,
+          "src": "demo-frames/Ddj0i8opT1R/3.jpg"
+        }
+      ]
+    },
+    {
+      "reel": {
+        "id": "DfGCFq_KBl7",
+        "shortcode": "DfGCFq_KBl7",
+        "url": "https://www.instagram.com/p/DfGCFq_KBl7/",
+        "headline": "AI slop to senior designer UI",
+        "summary": "A designer explains a trend of turning AI-generated \"slop\" dashboard designs into polished, senior-level UI using AI tools like Claude Code.",
+        "caption": "AI slop vs. senior designer",
+        "transcript": "There's a trend where designers are showing before and afters of AI Slop turned into beautiful user interfaces. This trend started when Demir Sokolowski posted this video on X, where he showed the exact steps of turning a Slop dashboard design into a modern UI that looks like a senior designer made it. It's a mast over one million views by curious designers trying to figure out how to get better design output from AI's like Cloud Code, and he said he's going to release a skill that packages his design principles. Other designers have also posted similar before and afters of mobile app designs, web designs, and more. I post videos all about getting better AI design output, so follow me if you want to learn more.",
+        "on_screen_text": "Damir Sokolovsky @heydamir Unslopping a vibecoded dashboard Watch on X EmberAI PRO Search anything... NAVIGATION Overview Inbox Projects New Customers Invoices Reports PLANS Enterprise 18 Business 64 Pro 210 Starter 480 Free 1.2k Overview Welcome back, Damir! PAID THIS MONTH $48,210 OVER... 07 3 less beautiful user interfaces. 24,860.40 +4.2% this month!! MON TUE WED THU FRI SAT SUN\n0 senior designer made it.\nSPACING Gap 17 pt 9:41 1 Good evening Exam in 91 days Cells and Energy 3 drills • 1 min Start 0 XP today 1 drill left AI-powered study plan Quests 0/150 XP Finish a session +100 XP Keep every heart +30 XP Today Learn You design principles.\nand more.",
+        "author": "Griffin Wooldridge",
+        "media_kind": "video",
+        "products": [],
+        "places": [],
+        "duration_s": null,
+        "posted_date": "2026-10-29",
+        "keyframe_count": 4,
+        "shared_at": "2026-11-01 21:59:22.524443+00",
+        "provenance": {
+          "url": "scraped.media",
+          "places": "derived.classifier",
+          "topics": "derived.classifier",
+          "caption": "scraped.caption",
+          "summary": "derived.classifier",
+          "products": "derived.classifier",
+          "transcript": "derived.audio_transcript",
+          "on_screen_text": "derived.keyframe_ocr"
+        },
+        "text_availability": {
+          "caption": "shown",
+          "transcript": "shown",
+          "on_screen_text": "shown"
+        },
+        "cost_usd": "0.035774",
+        "cost_detail": {
+          "classify": {
+            "model": "claude-sonnet-5",
+            "usd": 0.007466
+          },
+          "on-screen-text": {
+            "model": "claude-sonnet-5",
+            "usd": 0.028308
+          }
+        }
+      },
+      "labels": [
+        "Ai",
+        "Design"
+      ],
+      "entities": [],
+      "frames": [
+        {
+          "idx": 0,
+          "timestamp_s": 5.766667,
+          "src": "demo-frames/DfGCFq_KBl7/0.jpg"
+        },
+        {
+          "idx": 1,
+          "timestamp_s": 15.533333,
+          "src": "demo-frames/DfGCFq_KBl7/1.jpg"
+        },
+        {
+          "idx": 2,
+          "timestamp_s": 25.733333,
+          "src": "demo-frames/DfGCFq_KBl7/2.jpg"
+        },
+        {
+          "idx": 3,
+          "timestamp_s": 31.2,
+          "src": "demo-frames/DfGCFq_KBl7/3.jpg"
+        }
+      ]
+    }
+  ]
+}
